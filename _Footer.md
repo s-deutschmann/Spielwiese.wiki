@@ -1,1 +1,1 @@
-[Click here](www.google.de)
+[Click here](http://ema.cri-info.cm/wp-content/uploads/2019/07/2019BurkovTheHundred-pageMachineLearning.pdf)
